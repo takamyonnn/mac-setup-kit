@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="ja"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Mac便利セットアップ ｜ ChatGPT・Codex用</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f6f5;color:#152f32;font:15px/1.7 -apple-system,BlinkMacSystemFont,'Hiragino Sans','Noto Sans JP',sans-serif}main{max-width:1170px;margin:auto;padding:38px 35px 75px}header,summary,.bar,.row,.tagline,.head{display:flex;align-items:center}header{gap:17px;margin-bottom:24px}.logo{background:#0a514e;display:grid;place-items:center;width:70px;height:70px;border-radius:19px;flex:none}h1,h2,h3,p{margin:0}header small{letter-spacing:.13em;font-size:11px;font-weight:700;color:#007168}h1{font-size:clamp(22px,3.4vw,35px);line-height:1.3}h2{font-size:18px}h3{font-size:16px}.faint{color:#576b6d;font-size:13px}.tagline{margin-left:auto;gap:7px;color:#365e5b;font-size:13px}.tagline span{border-radius:7px;background:#e1eee9;padding:4px 10px}
+.guide{background:#e3f2ec;border:1px solid #c5e2d8;border-radius:17px;margin-bottom:26px}summary{cursor:pointer;gap:12px;list-style:none}summary::-webkit-details-marker{display:none}summary:after{content:'＋';margin-left:auto;color:#186361;font-size:18px}details[open]>summary:after{content:'−'}.guide summary{padding:15px 21px}.guide summary b{font-size:16px}.mini{font-size:11px;border-radius:5px;flex:none;padding:3px 8px;color:#00635b;background:#c8e6dc;font-weight:600}.steps{display:grid;grid-template-columns:1fr 1fr 1fr;gap:22px;padding:0 21px 18px;font-size:13px;color:#345452}.steps b{color:#123e40;font-size:14px}.steps p{margin-top:4px}a{color:#08645a;text-decoration:underline;text-underline-offset:3px}.grid{display:grid;grid-template-columns:minmax(0,1fr) 329px;gap:26px;align-items:start}.head{justify-content:space-between;gap:10px}button,input,textarea{font:inherit;color:inherit}button{cursor:pointer;border-radius:10px;background:#fff;border:1px solid #cfdbd6;padding:7px 13px;font-weight:550;font-size:14px}button:hover{filter:brightness(.96)}button:disabled{cursor:default;opacity:.52}.clear{color:#315f5c;border:0;background:none;font-size:13px;padding:6px 0}.presets{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;margin:11px 0}.presets button{padding:7px 4px}.presets button.on,#only.on{background:#08685e;color:white;border-color:#08685e}.bar{position:sticky;top:0;z-index:2;gap:8px;padding:8px 0 12px;background:#f4f6f5}.bar input{flex:1;min-width:0;border:1px solid #cfded8;border-radius:10px;background:white;padding:8px 13px;font-size:14px}.bar button{min-height:41px}.bar a{display:none}
+.group{background:#fff;border:1px solid #dce6e1;border-radius:16px;margin:0 0 14px;padding:0 19px;scroll-margin-top:66px}.group>summary{padding:15px 0;font-size:16px;font-weight:650}.group>summary .count{font-size:12px;font-weight:500;color:#42625d}.idx{font:600 13px/1.5 ui-monospace,monospace;color:#16816d}.row{cursor:pointer;gap:13px;padding:13px 0;border-top:1px solid #e8eeeb;align-items:flex-start}.row:hover b{color:#007362}input[type=checkbox]{width:19px;height:19px;flex:none;accent-color:#007367;margin:3px 0 0;cursor:pointer}.row span{min-width:0;flex:1}.row b{font-size:15px;font-weight:600}.row small{display:block;font-size:13px;line-height:1.65;color:#52686a}.row em{font-size:11px;font-weight:500;font-style:normal;background:#f8f0df;color:#805312;border-radius:6px;padding:2px 7px;flex:none}.row.checked b{color:#00665b}aside{position:sticky;top:20px;align-self:start}.panel{background:#0b3c3b;color:#f5fffb;padding:21px;border-radius:19px}.pill{font-size:13px;padding:3px 12px;border-radius:18px;background:#295953;font-variant-numeric:tabular-nums}.fixed{font-size:13px;color:#b4e4d6;margin-top:4px}nav{border-block:1px solid #416563;padding:10px 0;margin:15px 0}nav a{display:flex;justify-content:space-between;font-size:13px;text-decoration:none;color:#e2f6f1;padding:2px 0}nav a:hover{text-decoration:underline}nav span{color:#c5f4db;font-size:12px;font-variant-numeric:tabular-nums}.panel button{display:block;background:#b3f3d1;border:0;color:#073b38;width:100%;font-size:14px;padding:11px 7px;font-weight:650}#copy{background:transparent;color:#fff;border:1px solid #7a9e98;margin-top:9px}.instruction{font-size:13px;margin:8px 0 12px}.prompt{font-size:12.5px;background:#dbf0e9;border-radius:9px;user-select:all;padding:10px 12px;color:#193f3c;margin-bottom:15px}#msg{font-size:12px;color:#b9e0d6;margin-top:11px}.fine{color:#556b6b;font-size:12px;padding:12px 4px}.preview{border-top:1px solid #ccdcd6;margin-top:20px;padding:12px 0;color:#345c56}textarea{width:100%;height:400px;background:white;font-size:13px;padding:12px;border:1px solid #cddbd6;border-radius:12px;margin-top:9px;white-space:pre-wrap;overflow-wrap:anywhere}.preview button{margin-top:9px}#hint{font-size:12px;color:#0b6a60;padding-bottom:8px}#none{padding:20px} [hidden]{display:none!important}:focus-visible{outline:3px solid #3e93dc;outline-offset:3px}
+@media(max-height:740px){aside{position:static}}
+@media(max-width:910px){main{padding:23px 16px 40px}.grid{display:block}aside{position:static}.bar a{display:block;text-decoration:none;font-size:13px;border:1px solid #08685e;padding:9px 10px;background:#08685e;color:white;border-radius:9px}.steps{gap:16px}.logo{width:58px;height:58px}.tagline{display:none}header{gap:12px;margin-bottom:18px}.guide{margin-bottom:18px}.guide summary{padding:12px 15px}.row{gap:10px}.guide summary b{font-size:15px}.group{padding:0 14px}.group>summary{gap:9px}.row em{font-size:10px}.bar input{padding:9px 8px;font-size:13px}#only{font-size:13px;padding:6px 9px}.panel{scroll-margin-top:66px}}
+@media(max-width:615px){.steps{display:block;padding:0 15px 13px}.steps div+div{margin-top:10px}.logo{width:48px;height:48px;border-radius:14px}.logo svg{width:32px}h1{font-size:22px}h2{font-size:17px}header small{font-size:10px}.guide summary{gap:8px}.guide summary b{font-size:13px}.mini{font-size:10px;padding:2px 5px}.group .row b{font-size:14px}.group .row small{font-size:12px}.row{display:grid;grid-template-columns:19px 1fr;gap:5px 10px}.row em{grid-column:2;justify-self:start}.presets{gap:6px;margin-bottom:4px;grid-template-columns:repeat(2,1fr)}.presets button{font-size:13px;padding:6px 9px}.bar{gap:5px}.bar a{padding:9px 8px}.group summary{font-size:15px}.group>summary .count{font-size:11px}.guide .mini{display:none}.faint{font-size:12px}.bar input{font-size:12px}.panel{padding:20px}nav{display:grid;grid-template-columns:1fr 1fr;gap:6px 12px}nav a{font-size:11px;gap:3px}nav span{font-size:10px}#handoff{scroll-margin-top:60px}}
+#standardNote{font-size:12px;color:#285d52;padding:7px 11px;margin-bottom:9px;background:#dff1ea;border-radius:8px;overflow-wrap:anywhere}#standardNote.warn{background:#fff0d8;color:#784519}#standardNote:empty{display:none}
+ @media(min-width:911px){.panel{padding:18px}nav{margin:10px 0;padding:7px 0}nav a{line-height:1.45} .prompt{margin-bottom:9px}.panel button{padding:9px 4px}.fixed{margin-top:1px}}
+ </style></head>
+<body><main>
+<header><div class="logo"><svg width="45" height="45" viewBox="0 0 48 48" fill="none" stroke="#d6fff1" stroke-width="2.2" aria-hidden="true"><rect x="6" y="7" width="36" height="28" rx="4"/><path d="M24 35v7m-9 0h18M6 14h36M16 14v21"/><path d="m22 24 5 5 9-10" stroke="#99f2b7" stroke-width="3"/></svg></div><div><small>SETUP FOR CODEX</small><h1>Mac便利セットアップ</h1></div><div class="tagline"><span>%%GROUPS%%分野</span><span>選べる%%COUNT%%項目</span></div></header>
+<details class="guide"><summary><span class="mini">初回のみ</span><b>ChatGPTとCodexの準備方法を見る</b></summary>
+<div class="steps"><div><b>1　ChatGPTを入れる</b><p><a href="https://chatgpt.com/download/" target="_blank" rel="noopener noreferrer">公式のMac版をダウンロード ↗</a><br>「アプリケーション」に入れて開きます。新しいデスクトップ版にCodexも含まれます。</p></div>
+<div><b>2　Codexを開く</b><p>本人のアカウントでログインし、アプリ内でCodexを選択します。<a href="https://help.openai.com/en/articles/20001276-moving-to-the-new-chatgpt-desktop-app" target="_blank" rel="noopener noreferrer">旧版からの更新方法 ↗</a></p></div>
+<div><b>3　画面操作を許可する</b><p>設定の「Computer Use」で「Any App」を確認。案内に従い画面収録とアクセシビリティを本人が許可します。<a href="https://learn.chatgpt.com/docs/computer-use" target="_blank" rel="noopener noreferrer">公式手順 ↗</a></p></div></div></details>
+<noscript>項目を選ぶにはブラウザでこのファイルを開いてください。標準の指示書は同梱のMarkdownファイルでも利用できます。</noscript>
+<div class="grid"><div>
+<div class="head"><h2>使いたい機能を選ぶ</h2><button id="clear" class="clear">選択をクリア</button></div>
+<p class="faint">Typeless・Discord・Notion・LINEなどを全セットに含めました。不要なものだけチェックを外してください。</p>
+<div class="presets" id="presets"></div>
+<div class="bar"><input type="search" placeholder="アプリ名や設定を検索" aria-label="項目を検索"><button id="only" aria-pressed="false">選択中</button><a id="jump" href="#handoff">指示書へ</a></div>
+<div id="standardNote" role="status"></div><div id="hint" role="status" hidden></div>
+<div id="groups"></div><div id="none" hidden>該当する項目がありません。検索条件を変更してください。</div>
+<details class="preview" id="preview"><summary>生成した指示書の全文を見る</summary><textarea id="full" readonly aria-label="生成した指示書"></textarea></details>
+</div>
+<aside id="handoff"><div class="panel"><div class="head"><h2>Codexに渡す</h2><span class="pill" id="num"></span></div><p class="fixed">初回の準備　ChatGPT ＋ Codex</p><nav id="nav"></nav>
+<p class="instruction">設定するMacのCodexに、保存した指示書と次の一文を送ります。</p>
+<div class="prompt">添付の全項目をこのMacで画面操作して設定し、各番号の確認結果と本人の操作が必要な箇所を報告してください。</div>
+<button id="save">指示書を保存する（.md）</button><button id="copy">依頼文と指示をまとめてコピー</button>
+<div id="msg" role="status">コピーした場合はCodexにそのまま貼り付けられます。</div></div>
+<div class="fine">このページでは項目を選ぶだけです。Macの変更は、本人がCodexに依頼してから始まります。選択内容は外部に送信されません。ページを開き直すと標準に戻ります。<br><br>ログイン、権限の許可、本人確認は利用者が行います。組織や端末の制限により使えない機能はスキップします。</div></aside></div>
+</main><script>
+const data=%%JSON%%;
+const $=s=>document.querySelector(s), el=(tag,txt='')=>{const e=document.createElement(tag);e.textContent=txt;return e};
+const items=data.items,byID=new Map(items.map(x=>[x.id,x])), groups=new Map(), presets=new Map(),inputs=new Map();
+let selected=new Set(data.presets['標準']),only=false,doc='';
+function resetFilters(){$('input[type=search]').value='';only=false}
+function setPreset(name){
+ selected=new Set(data.presets[name]||[]);resetFilters();$('#hint').hidden=true;
+ for(const [title,g] of groups)g.node.open=true;
+ paint();
+}
+for(const [name,ids] of Object.entries(data.presets)){
+ const btn=el('button',name+' '+ids.length);btn.onclick=()=>setPreset(name);
+ $('#presets').append(btn);presets.set(name,btn);
+}
+function pick(id,on){
+ let more=[];
+ if(on){
+  const enable=k=>{for(const d of byID.get(k).dep){if(!selected.has(d)){enable(d);more.push(byID.get(d).title)}}selected.add(k)};
+  enable(id)
+ }else{
+  selected.delete(id);
+  for(const t of items)if(selected.has(t.id)&&t.dep.some(k=>!selected.has(k))){selected.delete(t.id);more.push(t.title)}
+ }
+ $('#hint').hidden=!more.length;
+ $('#hint').textContent=(on?'必要な項目も選択しました　':'依存する項目も外しました　')+more.join('、');
+ paint()
+}
+for(const t of items){
+ if(!groups.has(t.group)){
+  const n=groups.size+1,node=el('details'),summary=el('summary'),idx=el('span',String(n).padStart(2,'0')),count=el('span'),link=el('a',t.group),badge=el('span');
+  node.open=true;node.id='g'+n;node.className='group';idx.className='idx';count.className='count';
+  summary.append(idx,el('span',t.group),count);node.append(summary);
+  link.href='#'+node.id;link.append(badge);link.onclick=()=>{resetFilters();node.open=true;paint()};
+  $('#groups').append(node);$('#nav').append(link);groups.set(t.group,{node,link,count,badge,rows:[]});
+ }
+ const g=groups.get(t.group),label=el('label'),input=el('input'),span=el('span');
+ label.className='row';input.type='checkbox';input.id='id-'+t.id;span.append(el('b',t.title),el('small',t.sub));label.append(input,span);
+ if(t.badge)label.append(el('em',t.badge));
+ g.node.append(label);g.rows.push({t,input,label});inputs.set(t.id,input);input.onchange=()=>pick(t.id,input.checked)
+}
+function paint(){
+ const missing=data.presets['標準'].filter(k=>!selected.has(k));
+ const note=$('#standardNote');note.textContent=missing.length?'標準から外したもの　'+missing.map(k=>byID.get(k).title).join('、'):'標準のアプリと設定をすべて含んでいます。';
+ if(!selected.size)note.textContent='項目を選ぶか、上のセットを選んでください。';
+ if(selected.size===items.length)note.textContent='全項目を選択中。自動起動・キー操作・外観なども変更するため、実行前に内容を確認してください。';
+ note.classList.toggle('warn',!!missing.length||selected.size===items.length);
+ const active=items.filter(t=>selected.has(t.id)),q=$('input[type=search]').value.trim().toLowerCase();let visible=0;
+ for(const [name,g] of groups){
+  let n=0,yes=0;
+  for(const {t,input,label} of g.rows){
+   const check=selected.has(t.id);input.checked=check;label.classList.toggle('checked',check);yes+=+check;
+   label.hidden=(only&&!check)||!(name+' '+t.title+' '+t.sub+' '+t.badge).toLowerCase().includes(q);
+   n+=+!label.hidden;
+  }
+  g.node.hidden=!n;if(n&&(q||only))g.node.open=true;visible+=n;
+  g.count.textContent=g.badge.textContent=yes+' / '+g.rows.length;
+ }
+ for(const [name,btn] of presets){
+  const ids=data.presets[name],on=selected.size===ids.length&&ids.every(id=>selected.has(id));
+  btn.setAttribute('aria-pressed',String(on));btn.classList.toggle('on',on)
+ }
+ $('#only').setAttribute('aria-pressed',String(only));$('#only').classList.toggle('on',only);
+ $('#none').hidden=!!visible;$('#num').textContent=active.length+' 項目';$('#jump').textContent='指示書 '+active.length+' ↓';
+ const inventory=[data.index+'（'+active.length+'項目）',...Array.from(groups.keys()).flatMap(g=>{const names=active.filter(r=>r.group===g).map(r=>r.title);return names.length?['- **'+g+'**　'+names.join(' ／ ')]:[]})].join('\n');
+ const lines=active.map((t,i)=>'### '+(i+1)+'. '+t.title+'\n\n'+t.text);
+ doc=active.length?[data.start,inventory,data.begin,...lines,data.end].join('\n\n')+'\n':'';
+ $('#full').value=doc;$('#save').disabled=$('#copy').disabled=!doc;$('#msg').textContent=doc?'コピーした場合はCodexにそのまま貼り付けられます。':'項目を1つ以上選んでください。';
+}
+$('input[type=search]').oninput=paint;
+$('#only').onclick=()=>{only=!only;paint()};
+$('#clear').onclick=()=>setPreset('');
+$('#save').onclick=()=>{
+ const link=el('a');link.href=URL.createObjectURL(new Blob([doc],{type:'text/markdown;charset=utf-8'}));link.download='Mac-setup-selected.md';document.body.append(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(link.href),3000);$('#msg').textContent='保存先にあるMac-setup-selected.mdを添付してください。';
+};
+$('#copy').onclick=async()=>{
+ const text=data.request+'\n\n'+doc.slice(doc.indexOf(data.begin));
+ try{await navigator.clipboard.writeText(text);$('#msg').textContent='コピーしました。Codexに貼り付けてください。'}
+ catch(e){$('#preview').open=true;$('#full').value=text;$('#full').focus();$('#full').select();$('#msg').textContent='依頼文と指示を選択しました。⌘＋C でコピーしてください。'}
+};paint();
+</script></body></html>
